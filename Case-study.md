@@ -2,6 +2,8 @@
 
 ## Breakout Session #1 Pre-session downloads
 
+test
+
 ## Breakout Session #2 Pre-session downloads
 
 Code:  ALTER AUTHORIZATION ON DATABASE::BankCaseStudy TO sa;
