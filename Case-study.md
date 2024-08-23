@@ -50,4 +50,4 @@ https://lib.accelebrate.com/202408_DBC/setup/breakout/08-oWePjW/Breakout08-Pre_B
 
 
 ## Breakout Session #8 Post-session downloads
-
+https://lib.accelebrate.com/202408_DBC/setup/breakout/08-Z8Y6H8/Breakout08-Post.zip https://lib.accelebrate.com/202408_DBC/setup/breakout/08-Z8Y6H8/Breakout08-Post_Batchfile.bat 
